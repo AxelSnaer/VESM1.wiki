@@ -1,5 +1,5 @@
 # Verksmiðja 1 Wiki
-## Verkefni:
+### Verkefni:
 1. [Tvívívð hönnun](#)
 2. [Rafmagn](#)
 3. [Lóðun](#)
